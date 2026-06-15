@@ -1,0 +1,5 @@
+Copy the pitzDaily case from your OpenFOAM installation:
+
+cp -r $FOAM_TUTORIALS/incompressible/pimpleFoam/RAS/pitzDaily .
+
+Or use: find $FOAM_TUTORIALS -name 'pitzDaily' -type d

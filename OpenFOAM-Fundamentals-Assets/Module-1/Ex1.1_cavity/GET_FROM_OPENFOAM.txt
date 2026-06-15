@@ -1,0 +1,5 @@
+Copy the cavity case from your OpenFOAM installation:
+
+cp -r $FOAM_TUTORIALS/incompressible/icoFoam/cavity/cavity .
+
+Then delete system/blockMeshDict - you will write your own.

@@ -1,0 +1,3 @@
+Reuse the pipe wedge mesh topology from Exercise 1.2.
+Modify the pipe dimensions (D=0.1m, L=3.0m) and flow conditions for each Reynolds number case.
+Refer to the Exercise 3.3 PDF for details.
